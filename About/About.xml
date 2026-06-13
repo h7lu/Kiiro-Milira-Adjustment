@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Kiiro Milira Adjustment</name>
+  <author>h7lu</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <packageId>h7lu.KiiroMiliraAdjustment</packageId>
+  <description>Body render adjustment patches for Kiiro Race and Milira Race. Supports either mod on its own and applies whichever compatibility patches are relevant.</description>
+  <loadAfter>
+    <li>Ancot.KiiroRace</li>
+    <li>Ancot.MiliraRace</li>
+  </loadAfter>
+</ModMetaData>
