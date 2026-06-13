@@ -7,7 +7,7 @@ namespace KiiroMiliraAdjustment
     {
         public Mod_KiiroMiliraAdjustment(ModContentPack content) : base(content)
         {
-            new Harmony("h7lu.KiiroMiliraAdjustment").PatchAll();
+            new Harmony("acutus.KiiroMiliraAdjustment").PatchAll();
         }
     }
 }
