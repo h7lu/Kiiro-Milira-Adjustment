@@ -158,23 +158,23 @@ namespace KiiroMiliraAdjustment
             NodeKind kind = KindFor(node);
             if (kind == NodeKind.Hair)
             {
-                return def.hair ?? def.head;
+                return def.head;
             }
             if (kind == NodeKind.HeadApparel)
             {
-                return def.headApparel ?? def.head;
+                return def.head;
             }
             if (kind == NodeKind.BodyApparel)
             {
-                return def.bodyApparel ?? def.body;
+                return def.body;
             }
             if (kind == NodeKind.HeadAddon)
             {
-                return def.headAddon ?? def.hair ?? def.head;
+                return def.head;
             }
             if (kind == NodeKind.BodyAddon)
             {
-                return def.bodyAddon ?? def.body;
+                return def.body;
             }
             if (kind == NodeKind.Head)
             {
